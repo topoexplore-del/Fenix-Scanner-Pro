@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-03 12:05:27 (Hora Colombia)",
+  "checked_at": "2026-12-04 04:33:37 (Hora Colombia)",
   "regime": {
     "regime": "BULL",
     "icon": "\ud83d\udfe2",
     "advice": "Mercado alcista \u2014 se\u00f1ales LONG operan con criterios normales.",
-    "spy_price": 738.86,
-    "spy_sma200": 731.88,
-    "spy_vs_sma200_pct": 0.95,
-    "drawdown_52w_pct": -5.16,
-    "realized_vol_20d": 32.2
+    "spy_price": 739.18,
+    "spy_sma200": 732.18,
+    "spy_vs_sma200_pct": 0.96,
+    "drawdown_52w_pct": -5.12,
+    "realized_vol_20d": 31.5
   },
-  "confirmed": 17,
+  "confirmed": 4,
   "signals": [
     {
       "ticker": "APA",
@@ -88,77 +88,6 @@
       ]
     },
     {
-      "ticker": "USFD",
-      "composite": 76,
-      "prob": 95,
-      "buffett": 15,
-      "mos": -64.0,
-      "rs_rank": 91,
-      "asof": "2026-12-02",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "group": "\ud83c\udf10 Listado completo",
-      "zones": {
-        "entry": 111.2,
-        "tp1": 114.03,
-        "tp2": 116.86,
-        "sl": 106.95
-      },
-      "periods": [
-        "1 Mes",
-        "3 Meses",
-        "6 Meses"
-      ]
-    },
-    {
-      "ticker": "YUMC",
-      "composite": 75,
-      "prob": 95,
-      "buffett": 50,
-      "mos": -38.4,
-      "rs_rank": 95,
-      "asof": "2026-12-02",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "group": "\ud83c\udf10 Listado completo",
-      "zones": {
-        "entry": 51.64,
-        "tp1": 52.82,
-        "tp2": 54.0,
-        "sl": 49.87
-      },
-      "periods": [
-        "1 Mes",
-        "3 Meses",
-        "6 Meses"
-      ]
-    },
-    {
-      "ticker": "CNI",
-      "composite": 74,
-      "prob": 95,
-      "buffett": 65,
-      "mos": -55.2,
-      "rs_rank": 91,
-      "asof": "2026-12-02",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "group": "\ud83c\udf10 Listado completo",
-      "zones": {
-        "entry": 128.58,
-        "tp1": 131.01,
-        "tp2": 133.44,
-        "sl": 124.94
-      },
-      "periods": [
-        "1 Semana",
-        "3 Meses"
-      ]
-    },
-    {
       "ticker": "RUSHA",
       "composite": 65,
       "prob": 95,
@@ -182,299 +111,11 @@
         "3 Meses",
         "6 Meses"
       ]
-    },
-    {
-      "ticker": "DSGX",
-      "composite": 61,
-      "prob": 95,
-      "buffett": 70,
-      "mos": -68.3,
-      "rs_rank": 96,
-      "asof": "2026-12-02",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "group": "\ud83c\udf10 Listado completo",
-      "zones": {
-        "entry": 94.37,
-        "tp1": 96.84,
-        "tp2": 99.31,
-        "sl": 90.67
-      },
-      "periods": [
-        "1 Semana"
-      ]
-    },
-    {
-      "ticker": "HAE",
-      "composite": 55,
-      "prob": 95,
-      "buffett": 45,
-      "mos": -74.6,
-      "rs_rank": 96,
-      "asof": "2026-12-02",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "group": "\ud83c\udf10 Listado completo",
-      "zones": {
-        "entry": 123.57,
-        "tp1": 127.4,
-        "tp2": 131.23,
-        "sl": 117.82
-      },
-      "periods": [
-        "1 Semana",
-        "3 Meses"
-      ]
-    },
-    {
-      "ticker": "IDVZ",
-      "composite": 25,
-      "prob": 88,
-      "buffett": 5,
-      "mos": null,
-      "rs_rank": 66,
-      "asof": "2026-12-02",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "group": "\ud83c\udf10 Listado completo",
-      "zones": {
-        "entry": 33.83,
-        "tp1": 34.26,
-        "tp2": 34.69,
-        "sl": 33.18
-      },
-      "periods": [
-        "1 Semana"
-      ]
-    },
-    {
-      "ticker": "SPDV",
-      "composite": 25,
-      "prob": 86,
-      "buffett": 5,
-      "mos": null,
-      "rs_rank": 73,
-      "asof": "2026-12-02",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "group": "\ud83c\udf10 Listado completo",
-      "zones": {
-        "entry": 41.3,
-        "tp1": 41.81,
-        "tp2": 42.32,
-        "sl": 40.53
-      },
-      "periods": [
-        "1 Semana"
-      ]
-    },
-    {
-      "ticker": "QDIV",
-      "composite": 25,
-      "prob": 76,
-      "buffett": 5,
-      "mos": null,
-      "rs_rank": 89,
-      "asof": "2026-12-02",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "group": "\ud83c\udf10 Listado completo",
-      "zones": {
-        "entry": 42.33,
-        "tp1": 42.83,
-        "tp2": 43.33,
-        "sl": 41.58
-      },
-      "periods": [
-        "1 Mes"
-      ]
-    },
-    {
-      "ticker": "RDIV",
-      "composite": 25,
-      "prob": 73,
-      "buffett": 5,
-      "mos": null,
-      "rs_rank": 72,
-      "asof": "2026-12-02",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "group": "\ud83c\udf10 Listado completo",
-      "zones": {
-        "entry": 61.93,
-        "tp1": 62.79,
-        "tp2": 63.65,
-        "sl": 60.64
-      },
-      "periods": [
-        "1 Mes"
-      ]
-    },
-    {
-      "ticker": "KBWP",
-      "composite": 25,
-      "prob": 65,
-      "buffett": 5,
-      "mos": null,
-      "rs_rank": 91,
-      "asof": "2026-12-02",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "group": "\ud83c\udf10 Listado completo",
-      "zones": {
-        "entry": 142.83,
-        "tp1": 145.21,
-        "tp2": 147.59,
-        "sl": 139.26
-      },
-      "periods": [
-        "1 Mes"
-      ]
-    },
-    {
-      "ticker": "GVLU",
-      "composite": 25,
-      "prob": 61,
-      "buffett": 5,
-      "mos": null,
-      "rs_rank": 78,
-      "asof": "2026-12-02",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "group": "\ud83c\udf10 Listado completo",
-      "zones": {
-        "entry": 29.09,
-        "tp1": 29.45,
-        "tp2": 29.81,
-        "sl": 28.55
-      },
-      "periods": [
-        "1 Semana"
-      ]
-    },
-    {
-      "ticker": "THOR",
-      "composite": 25,
-      "prob": 61,
-      "buffett": 5,
-      "mos": null,
-      "rs_rank": 59,
-      "asof": "2026-12-02",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "group": "\ud83c\udf10 Listado completo",
-      "zones": {
-        "entry": 25.66,
-        "tp1": 25.98,
-        "tp2": 26.3,
-        "sl": 25.18
-      },
-      "periods": [
-        "1 Semana"
-      ]
-    },
-    {
-      "ticker": "FIW",
-      "composite": 15,
-      "prob": 55,
-      "buffett": 0,
-      "mos": null,
-      "rs_rank": 93,
-      "asof": "2026-12-02",
-      "live": null,
-      "status": null,
-      "max_chase": null,
-      "group": "\ud83c\udf10 Listado completo",
-      "zones": {
-        "entry": 119.09,
-        "tp1": 120.95,
-        "tp2": 122.81,
-        "sl": 116.3
-      },
-      "periods": [
-        "1 Semana",
-        "1-3 Meses"
-      ]
     }
   ],
   "watchlist": [
     {
       "ticker": "NEM",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "INSW",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "ANF",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "PLX",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "DHT",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "AEM",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "GFI",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "IAG",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "OGC",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "IESC",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "YB",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "UGP",
       "failed": [
         "Radar"
       ]
@@ -486,13 +127,79 @@
       ]
     },
     {
-      "ticker": "NATL",
+      "ticker": "CTSH",
       "failed": [
-        "Analysis"
+        "Radar"
       ]
     },
     {
-      "ticker": "CTSH",
+      "ticker": "CF",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "NXPI",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "META",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "NXPI",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "STZ",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "CRS",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "POWL",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "CBOE",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "POWL",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "WTS",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "GRMN",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "YMM",
       "failed": [
         "Radar"
       ]

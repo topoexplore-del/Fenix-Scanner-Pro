@@ -1,16 +1,16 @@
 {
-  "checked_at": "2026-12-08 17:58:04 (Hora Colombia)",
+  "checked_at": "2026-12-08 20:13:44 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
     "advice": "Mercado en transici\u00f3n \u2014 solo se\u00f1ales de m\u00e1xima calidad (RS alto).",
-    "spy_price": 724.36,
+    "spy_price": 724.35,
     "spy_sma200": 732.84,
     "spy_vs_sma200_pct": -1.16,
-    "drawdown_52w_pct": -7.02,
+    "drawdown_52w_pct": -7.03,
     "realized_vol_20d": 26.5
   },
-  "confirmed": 13,
+  "confirmed": 14,
   "signals": [
     {
       "ticker": "BWLP",
@@ -159,6 +159,32 @@
         "sl": 12.33
       },
       "periods": [
+        "1 Mes",
+        "3 Meses",
+        "6 Meses",
+        "1 A\u00f1o"
+      ]
+    },
+    {
+      "ticker": "PLTR",
+      "composite": 80,
+      "prob": 95,
+      "buffett": 85,
+      "mos": -93.2,
+      "rs_rank": 87,
+      "asof": "2026-12-08",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "group": "\ud83c\udfaf Watchlist Core",
+      "zones": {
+        "entry": 181.7,
+        "tp1": 190.49,
+        "tp2": 199.28,
+        "sl": 168.51
+      },
+      "periods": [
+        "1 Semana",
         "1 Mes",
         "3 Meses",
         "6 Meses",

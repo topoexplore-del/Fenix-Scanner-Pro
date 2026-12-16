@@ -1,38 +1,65 @@
 {
-  "checked_at": "2026-12-15 06:54:08 (Hora Colombia)",
+  "checked_at": "2026-12-16 00:45:27 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
     "advice": "Mercado en transici\u00f3n \u2014 solo se\u00f1ales de m\u00e1xima calidad (RS alto).",
-    "spy_price": 697.43,
-    "spy_sma200": 733.32,
-    "spy_vs_sma200_pct": -4.89,
-    "drawdown_52w_pct": -10.48,
-    "realized_vol_20d": 27.9
+    "spy_price": 688.53,
+    "spy_sma200": 733.36,
+    "spy_vs_sma200_pct": -6.11,
+    "drawdown_52w_pct": -11.62,
+    "realized_vol_20d": 27.5
   },
-  "confirmed": 2,
+  "confirmed": 3,
   "signals": [
     {
-      "ticker": "BMI",
-      "composite": 68,
+      "ticker": "IMAX",
+      "composite": 86,
       "prob": 95,
-      "buffett": 80,
-      "mos": -70.3,
-      "rs_rank": 98,
-      "asof": "2026-12-11",
+      "buffett": 95,
+      "mos": -56.3,
+      "rs_rank": 62,
+      "asof": "2026-12-15",
       "live": null,
       "status": null,
       "max_chase": null,
-      "group": "\ud83c\uddfa\ud83c\uddf8 US Market",
+      "group": "\ud83c\udf10 Listado completo",
       "zones": {
-        "entry": 156.52,
-        "tp1": 162.78,
-        "tp2": 169.04,
-        "sl": 147.13
+        "entry": 49.23,
+        "tp1": 50.98,
+        "tp2": 52.73,
+        "sl": 46.6
       },
       "periods": [
+        "1 Mes",
         "3 Meses",
-        "6 Meses"
+        "6 Meses",
+        "1 A\u00f1o"
+      ]
+    },
+    {
+      "ticker": "ATI",
+      "composite": 80,
+      "prob": 95,
+      "buffett": 55,
+      "mos": -82.0,
+      "rs_rank": 91,
+      "asof": "2026-12-15",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "group": "\ud83c\udf10 Listado completo",
+      "zones": {
+        "entry": 199.96,
+        "tp1": 209.39,
+        "tp2": 218.82,
+        "sl": 185.81
+      },
+      "periods": [
+        "1 Mes",
+        "3 Meses",
+        "6 Meses",
+        "1 A\u00f1o"
       ]
     },
     {
@@ -40,18 +67,18 @@
       "composite": 66,
       "prob": 95,
       "buffett": 5,
-      "mos": -51.5,
+      "mos": -50.9,
       "rs_rank": 98,
-      "asof": "2026-12-14",
+      "asof": "2026-12-15",
       "live": null,
       "status": null,
       "max_chase": null,
       "group": "\ud83c\udfaf Watchlist Core",
       "zones": {
-        "entry": 29.24,
-        "tp1": 30.14,
-        "tp2": 31.04,
-        "sl": 27.89
+        "entry": 28.89,
+        "tp1": 29.77,
+        "tp2": 30.65,
+        "sl": 27.57
       },
       "periods": [
         "1 Mes",
@@ -62,93 +89,93 @@
   ],
   "watchlist": [
     {
-      "ticker": "META",
+      "ticker": "UG",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "PDD",
+      "ticker": "FRD",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "RSI",
+      "ticker": "PLX",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "SEZL",
-      "failed": [
-        "Entry Zones"
-      ]
-    },
-    {
-      "ticker": "CBOE",
+      "ticker": "PXED",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "CRS",
+      "ticker": "YB",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "YMM",
+      "ticker": "DRD",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "CSCO",
-      "failed": [
-        "Analysis"
-      ]
-    },
-    {
-      "ticker": "PLTR",
+      "ticker": "FOX",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "QLYS",
+      "ticker": "FOXA",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "CORT",
+      "ticker": "PVL",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "ADP",
+      "ticker": "MU",
       "failed": [
-        "Analysis"
+        "Radar"
       ]
     },
     {
-      "ticker": "RCL",
+      "ticker": "MU",
       "failed": [
-        "Analysis"
+        "Radar"
       ]
     },
     {
-      "ticker": "UDR",
+      "ticker": "ITRN",
       "failed": [
-        "Analysis"
+        "Radar"
       ]
     },
     {
-      "ticker": "MTCH",
+      "ticker": "KMT",
       "failed": [
-        "Analysis"
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "BTG",
+      "failed": [
+        "Radar"
+      ]
+    },
+    {
+      "ticker": "MAKO",
+      "failed": [
+        "Radar"
       ]
     }
   ]

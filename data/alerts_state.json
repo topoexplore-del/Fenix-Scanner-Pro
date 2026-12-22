@@ -1,11 +1,26 @@
 {
   "2026-12-21": [
+    "APRB",
+    "APRW",
     "BMI",
+    "BUFT",
     "CBOE",
+    "CRT",
+    "DDSQ",
+    "DECM",
     "DGX",
     "GD",
+    "HYGW",
+    "JULH",
     "NDAQ",
+    "PAY",
+    "PBAP",
+    "PBP",
     "SEZL",
-    "SPGI"
+    "SPGI",
+    "XDEC",
+    "XFEB",
+    "XISE",
+    "ZALT"
   ]
 }

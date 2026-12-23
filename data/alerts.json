@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-22 19:58:19 (Hora Colombia)",
+  "checked_at": "2026-12-22 20:05:35 (Hora Colombia)",
   "regime": {
     "regime": "NEUTRAL",
     "icon": "\ud83d\udfe1",
     "advice": "Mercado en transici\u00f3n \u2014 solo se\u00f1ales de m\u00e1xima calidad (RS alto).",
-    "spy_price": 728.7,
+    "spy_price": 728.68,
     "spy_sma200": 732.17,
-    "spy_vs_sma200_pct": -0.47,
-    "drawdown_52w_pct": -6.16,
+    "spy_vs_sma200_pct": -0.48,
+    "drawdown_52w_pct": -6.17,
     "realized_vol_20d": 21.1
   },
   "confirmed": 7,

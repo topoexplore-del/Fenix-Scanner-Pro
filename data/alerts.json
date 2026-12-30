@@ -1,17 +1,491 @@
 {
-  "checked_at": "2026-12-29 16:49:06 (Hora Colombia)",
+  "checked_at": "2026-12-29 21:07:48 (Hora Colombia)",
   "regime": {
     "regime": "BULL",
     "icon": "\ud83d\udfe2",
     "advice": "Mercado alcista \u2014 se\u00f1ales LONG operan con criterios normales.",
-    "spy_price": 736.27,
-    "spy_sma200": 733.66,
-    "spy_vs_sma200_pct": 0.36,
+    "spy_price": 736.25,
+    "spy_sma200": 733.65,
+    "spy_vs_sma200_pct": 0.35,
     "drawdown_52w_pct": -5.19,
     "realized_vol_20d": 20.5
   },
-  "confirmed": 0,
-  "signals": [],
+  "confirmed": 21,
+  "signals": [
+    {
+      "ticker": "VLO",
+      "composite": 100,
+      "prob": 95,
+      "buffett": 65,
+      "mos": -16.7,
+      "rs_rank": 45,
+      "asof": "2026-12-29",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "group": "\ud83c\uddfa\ud83c\uddf8 US Market",
+      "zones": {
+        "entry": 374.2,
+        "tp1": 385.91,
+        "tp2": 397.62,
+        "sl": 356.63
+      },
+      "periods": [
+        "1 Semana",
+        "1 Mes",
+        "3 Meses",
+        "6 Meses",
+        "1 A\u00f1o"
+      ]
+    },
+    {
+      "ticker": "SHEL",
+      "composite": 91,
+      "prob": 95,
+      "buffett": 85,
+      "mos": 35.0,
+      "rs_rank": 70,
+      "asof": "2026-12-29",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "group": "\ud83c\uddec\ud83c\udde7 Reino Unido",
+      "zones": {
+        "entry": 98.74,
+        "tp1": 100.45,
+        "tp2": 102.16,
+        "sl": 96.17
+      },
+      "periods": [
+        "1 Semana",
+        "3 Meses",
+        "6 Meses"
+      ]
+    },
+    {
+      "ticker": "CRT",
+      "composite": 90,
+      "prob": 95,
+      "buffett": 65,
+      "mos": -83.6,
+      "rs_rank": 94,
+      "asof": "2026-12-29",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "group": "\ud83c\udf10 Listado completo",
+      "zones": {
+        "entry": 13.55,
+        "tp1": 14.1,
+        "tp2": 14.65,
+        "sl": 12.73
+      },
+      "periods": [
+        "3 Meses",
+        "6 Meses",
+        "1 A\u00f1o"
+      ]
+    },
+    {
+      "ticker": "SN",
+      "composite": 80,
+      "prob": 95,
+      "buffett": 75,
+      "mos": -77.8,
+      "rs_rank": 97,
+      "asof": "2026-12-29",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "group": "\ud83c\udf10 Listado completo",
+      "zones": {
+        "entry": 244.46,
+        "tp1": 253.39,
+        "tp2": 262.32,
+        "sl": 231.06
+      },
+      "periods": [
+        "3 Meses",
+        "6 Meses"
+      ]
+    },
+    {
+      "ticker": "DGX",
+      "composite": 76,
+      "prob": 95,
+      "buffett": 40,
+      "mos": -54.2,
+      "rs_rank": 91,
+      "asof": "2026-12-29",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "group": "\ud83c\uddfa\ud83c\uddf8 US Market",
+      "zones": {
+        "entry": 271.81,
+        "tp1": 276.4,
+        "tp2": 280.99,
+        "sl": 264.93
+      },
+      "periods": [
+        "3 Meses"
+      ]
+    },
+    {
+      "ticker": "GD",
+      "composite": 75,
+      "prob": 95,
+      "buffett": 50,
+      "mos": -47.7,
+      "rs_rank": 88,
+      "asof": "2026-12-29",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "group": "\ud83c\uddfa\ud83c\uddf8 US Market",
+      "zones": {
+        "entry": 378.59,
+        "tp1": 384.86,
+        "tp2": 391.13,
+        "sl": 369.19
+      },
+      "periods": [
+        "3 Meses"
+      ]
+    },
+    {
+      "ticker": "CVX",
+      "composite": 71,
+      "prob": 95,
+      "buffett": 75,
+      "mos": -18.0,
+      "rs_rank": 73,
+      "asof": "2026-12-29",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "group": "\ud83c\uddfa\ud83c\uddf8 US Market",
+      "zones": {
+        "entry": 213.94,
+        "tp1": 217.99,
+        "tp2": 222.04,
+        "sl": 207.87
+      },
+      "periods": [
+        "1 Semana",
+        "3 Meses"
+      ]
+    },
+    {
+      "ticker": "FTKI",
+      "composite": 25,
+      "prob": 88,
+      "buffett": 5,
+      "mos": null,
+      "rs_rank": 82,
+      "asof": "2026-12-29",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "group": "\ud83c\udf10 Listado completo",
+      "zones": {
+        "entry": 19.2,
+        "tp1": 19.4,
+        "tp2": 19.6,
+        "sl": 18.9
+      },
+      "periods": [
+        "1 Mes"
+      ]
+    },
+    {
+      "ticker": "DEM",
+      "composite": 25,
+      "prob": 80,
+      "buffett": 5,
+      "mos": null,
+      "rs_rank": 42,
+      "asof": "2026-12-29",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "group": "\ud83c\udf10 Listado completo",
+      "zones": {
+        "entry": 51.63,
+        "tp1": 52.14,
+        "tp2": 52.65,
+        "sl": 50.87
+      },
+      "periods": [
+        "1 Mes"
+      ]
+    },
+    {
+      "ticker": "AMLP",
+      "composite": 25,
+      "prob": 78,
+      "buffett": 5,
+      "mos": null,
+      "rs_rank": 69,
+      "asof": "2026-12-29",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "group": "\ud83c\udf10 Listado completo",
+      "zones": {
+        "entry": 51.47,
+        "tp1": 52.14,
+        "tp2": 52.81,
+        "sl": 50.46
+      },
+      "periods": [
+        "1 Semana",
+        "1-3 Meses"
+      ]
+    },
+    {
+      "ticker": "ORR",
+      "composite": 25,
+      "prob": 78,
+      "buffett": 5,
+      "mos": null,
+      "rs_rank": 89,
+      "asof": "2026-12-29",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "group": "\ud83c\udf10 Listado completo",
+      "zones": {
+        "entry": 40.66,
+        "tp1": 41.15,
+        "tp2": 41.64,
+        "sl": 39.92
+      },
+      "periods": [
+        "1-3 Meses"
+      ]
+    },
+    {
+      "ticker": "ISTB",
+      "composite": 25,
+      "prob": 75,
+      "buffett": 5,
+      "mos": null,
+      "rs_rank": 73,
+      "asof": "2026-12-29",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "group": "\ud83c\udf10 Listado completo",
+      "zones": {
+        "entry": 47.13,
+        "tp1": 47.21,
+        "tp2": 47.29,
+        "sl": 47.01
+      },
+      "periods": [
+        "1 Mes"
+      ]
+    },
+    {
+      "ticker": "DIV",
+      "composite": 25,
+      "prob": 65,
+      "buffett": 5,
+      "mos": null,
+      "rs_rank": 71,
+      "asof": "2026-12-29",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "group": "\ud83c\udf10 Listado completo",
+      "zones": {
+        "entry": 18.78,
+        "tp1": 18.97,
+        "tp2": 19.16,
+        "sl": 18.5
+      },
+      "periods": [
+        "1 Semana"
+      ]
+    },
+    {
+      "ticker": "DTH",
+      "composite": 25,
+      "prob": 65,
+      "buffett": 5,
+      "mos": null,
+      "rs_rank": 55,
+      "asof": "2026-12-29",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "group": "\ud83c\udf10 Listado completo",
+      "zones": {
+        "entry": 54.7,
+        "tp1": 55.24,
+        "tp2": 55.78,
+        "sl": 53.89
+      },
+      "periods": [
+        "1 Semana"
+      ]
+    },
+    {
+      "ticker": "FNDF",
+      "composite": 25,
+      "prob": 65,
+      "buffett": 5,
+      "mos": null,
+      "rs_rank": 48,
+      "asof": "2026-12-29",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "group": "\ud83c\udf10 Listado completo",
+      "zones": {
+        "entry": 50.87,
+        "tp1": 51.42,
+        "tp2": 51.97,
+        "sl": 50.04
+      },
+      "periods": [
+        "1 Mes"
+      ]
+    },
+    {
+      "ticker": "ICPY",
+      "composite": 25,
+      "prob": 65,
+      "buffett": 5,
+      "mos": null,
+      "rs_rank": 78,
+      "asof": "2026-12-29",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "group": "\ud83c\udf10 Listado completo",
+      "zones": {
+        "entry": 13.37,
+        "tp1": 13.5,
+        "tp2": 13.63,
+        "sl": 13.17
+      },
+      "periods": [
+        "1 Mes"
+      ]
+    },
+    {
+      "ticker": "JIVE",
+      "composite": 25,
+      "prob": 65,
+      "buffett": 5,
+      "mos": null,
+      "rs_rank": 46,
+      "asof": "2026-12-29",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "group": "\ud83c\udf10 Listado completo",
+      "zones": {
+        "entry": 87.71,
+        "tp1": 88.72,
+        "tp2": 89.73,
+        "sl": 86.19
+      },
+      "periods": [
+        "1 Mes"
+      ]
+    },
+    {
+      "ticker": "IPKW",
+      "composite": 25,
+      "prob": 62,
+      "buffett": 5,
+      "mos": null,
+      "rs_rank": 59,
+      "asof": "2026-12-29",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "group": "\ud83c\udf10 Listado completo",
+      "zones": {
+        "entry": 58.06,
+        "tp1": 58.75,
+        "tp2": 59.44,
+        "sl": 57.03
+      },
+      "periods": [
+        "1 Mes"
+      ]
+    },
+    {
+      "ticker": "NORW",
+      "composite": 25,
+      "prob": 61,
+      "buffett": 5,
+      "mos": null,
+      "rs_rank": 65,
+      "asof": "2026-12-29",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "group": "\ud83c\udf10 Listado completo",
+      "zones": {
+        "entry": 35.66,
+        "tp1": 36.13,
+        "tp2": 36.6,
+        "sl": 34.95
+      },
+      "periods": [
+        "1 Semana"
+      ]
+    },
+    {
+      "ticker": "IYZ",
+      "composite": 15,
+      "prob": 63,
+      "buffett": 0,
+      "mos": null,
+      "rs_rank": 89,
+      "asof": "2026-12-29",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "group": "\ud83c\udf10 Listado completo",
+      "zones": {
+        "entry": 44.34,
+        "tp1": 45.27,
+        "tp2": 46.2,
+        "sl": 42.95
+      },
+      "periods": [
+        "1-3 Meses"
+      ]
+    },
+    {
+      "ticker": "RSPC",
+      "composite": 15,
+      "prob": 63,
+      "buffett": 5,
+      "mos": null,
+      "rs_rank": 92,
+      "asof": "2026-12-29",
+      "live": null,
+      "status": null,
+      "max_chase": null,
+      "group": "\ud83c\udf10 Listado completo",
+      "zones": {
+        "entry": 39.58,
+        "tp1": 40.13,
+        "tp2": 40.68,
+        "sl": 38.75
+      },
+      "periods": [
+        "1-3 Meses"
+      ]
+    }
+  ],
   "watchlist": [
     {
       "ticker": "SMCI",
@@ -21,12 +495,6 @@
     },
     {
       "ticker": "SMCI",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "VLO",
       "failed": [
         "Radar"
       ]
@@ -44,61 +512,67 @@
       ]
     },
     {
-      "ticker": "PBR",
+      "ticker": "PBF",
+      "failed": [
+        "Analysis"
+      ]
+    },
+    {
+      "ticker": "TRMD",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "PBR",
+      "ticker": "AVAH",
+      "failed": [
+        "Analysis"
+      ]
+    },
+    {
+      "ticker": "BWLP",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "SHEL",
+      "ticker": "LPG",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "COP",
+      "ticker": "SU",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "OKE",
+      "ticker": "HAFN",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "MATX",
+      "ticker": "PLX",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "NXPI",
+      "ticker": "DHT",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "META",
+      "ticker": "FRD",
       "failed": [
         "Radar"
       ]
     },
     {
-      "ticker": "NXPI",
-      "failed": [
-        "Radar"
-      ]
-    },
-    {
-      "ticker": "RDDT",
+      "ticker": "INSW",
       "failed": [
         "Radar"
       ]

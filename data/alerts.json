@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-31 16:15:51 (Hora Colombia)",
+  "checked_at": "2026-12-31 21:02:46 (Hora Colombia)",
   "regime": {
     "regime": "BEAR",
     "icon": "\ud83d\udd34",
     "advice": "Mercado bajista \u2014 alertas de compra suspendidas (preservar capital).",
-    "spy_price": 723.37,
+    "spy_price": 723.09,
     "spy_sma200": 734.29,
-    "spy_vs_sma200_pct": -1.49,
-    "drawdown_52w_pct": -6.85,
-    "realized_vol_20d": 20.7
+    "spy_vs_sma200_pct": -1.53,
+    "drawdown_52w_pct": -6.89,
+    "realized_vol_20d": 20.8
   },
   "confirmed": 0,
   "signals": [],
